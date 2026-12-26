@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>С Новым 2027 годом!</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#fff;font-family:Georgia,serif;background:radial-gradient(circle at 50% 15%,#7e101b,#26030a 55%,#090307);min-height:100vh;overflow-x:hidden}
+main{max-width:900px;margin:auto;padding:34px 18px;text-align:center}.tag{letter-spacing:5px;color:#ffd78c;font:12px Arial;text-transform:uppercase}
+h1{font-size:clamp(38px,8vw,76px);margin:16px 0;color:#ffe0a2;text-shadow:0 0 25px #ff3c45}
+.sub{font:16px Arial;color:#f8dadd}.tree{font-size:clamp(110px,25vw,210px);line-height:1.2;filter:drop-shadow(0 0 25px #ffcf70);animation:sway 3s ease-in-out infinite alternate}
+@keyframes sway{to{transform:rotate(2deg) scale(1.03)}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0}
+.card{padding:22px 12px;border:1px solid #d69b60;border-radius:18px;background:#ffffff12;backdrop-filter:blur(8px);box-shadow:0 8px 30px #0005}
+.card b{display:block;color:#ffdc9d;font-size:24px;margin-bottom:8px}.card span{font:13px Arial;color:#f8dadd}
+button{border:0;border-radius:30px;padding:14px 24px;background:linear-gradient(90deg,#ffd27c,#fff0bd);color:#4b0710;font-weight:bold;font-size:16px;cursor:pointer}
+footer{margin-top:35px;color:#eabfc0;font:12px Arial}.snow{position:fixed;top:-10px;color:#fff;animation:fall linear infinite;pointer-events:none}@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+</style></head>
+<body><main><div class="tag">SPECIAL NEW YEAR EDITION · 2027</div>
+<h1>С Новым годом!</h1><p class="sub">Пусть эта ночь станет началом чего-то невероятного</p>
+<div class="tree">🎄</div><p class="sub">Для наших замечательных друзей</p>
+<section class="cards">
+<div class="card"><b>Марк</b><span>Пусть впереди ждут победы и яркие приключения!</span></div>
+<div class="card"><b>Фарида</b><span>Пусть каждый день приносит радость и улыбки!</span></div>
+<div class="card"><b>Лиза</b><span>Пусть сбываются мечты и случаются чудеса!</span></div>
+<div class="card"><b>Катя</b><span>Пусть год будет добрым, счастливым и волшебным!</span></div>
+</section>
+<button onclick="document.getElementById('wish').hidden=false;this.textContent='С Новым годом! ❤️'">Открыть праздничное пожелание</button>
+<p id="wish" hidden class="sub" style="font-size:20px;color:#ffe0a2">Ребята, будьте счастливы! Берегите друг друга, мечтайте смело и пусть у каждого будет свой повод улыбаться. ❤️</p>
+<footer>Сделано с теплом специально для Марка, Фариды, Лизы и Кати · 2027</footer></main>
+<script>
+for(let i=0;i<45;i++){let s=document.createElement('div');s.className='snow';s.textContent='❄';s.style.left=Math.random()*100+'vw';s.style.opacity=.3+Math.random()*.7;s.style.fontSize=8+Math.random()*15+'px';s.style.animationDuration=5+Math.random()*9+'s';s.style.animationDelay=-Math.random()*12+'s';document.body.appendChild(s)}
+</script></body></html>
